@@ -1,16 +1,5 @@
-// Smooth scrolling for navigation links
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-    anchor.addEventListener('click', function (e) {
-        e.preventDefault();
-        const target = document.querySelector(this.getAttribute('href'));
-        if (target) {
-            target.scrollIntoView({
-                behavior: 'smooth',
-                block: 'start'
-            });
-        }
-    });
-});
+// Défilement doux : assuré par « scroll-behavior: smooth » dans styles.css.
+// Le lien change l'ancre de l'adresse, ce qui permet la mise en évidence de l'article visé (:target).
 
 // Add active state to navigation based on scroll position
 const sections = document.querySelectorAll('section[id]');

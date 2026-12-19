@@ -502,3 +502,115 @@ html {
     background-color: var(--primary-color);
     color: white;
 }
+
+/* Laisse la place à la barre de navigation collante quand on arrive sur une ancre */
+section[id],
+.guide-article {
+    scroll-margin-top: 90px;
+}
+
+/* Bandeau de la suite MyApps, au début de la page */
+.suite-banner {
+    display: inline-flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+    padding: 8px 18px;
+    margin-bottom: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.15);
+    color: rgba(255, 255, 255, 0.95);
+    font-size: 0.9rem;
+}
+
+.suite-banner a {
+    color: white;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+/* Cartes cliquables : elles mènent à l'article du guide correspondant */
+a.feature-card {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+a.feature-card:hover h3,
+a.feature-card:focus-visible h3 {
+    color: var(--primary-color);
+}
+
+a.feature-card:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 2px;
+}
+
+/* Guide des fonctionnalités : un article par carte */
+.feature-guide {
+    background-color: var(--background-alt);
+}
+
+.feature-guide-intro {
+    text-align: center;
+    color: var(--text-light);
+    margin: -1.5rem auto 2.5rem;
+}
+
+.guide-articles {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 860px;
+    margin: 0 auto;
+}
+
+.guide-article {
+    background-color: white;
+    padding: 28px 32px;
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+}
+
+.guide-article h3 {
+    font-size: 1.3rem;
+    margin-bottom: 12px;
+    color: var(--text-dark);
+}
+
+.guide-article p,
+.guide-article li {
+    color: var(--text-light);
+    line-height: 1.6;
+}
+
+.guide-article p + p,
+.guide-article ul + p,
+.guide-article p + ul {
+    margin-top: 12px;
+}
+
+.guide-article ul {
+    padding-left: 22px;
+}
+
+.guide-article li {
+    margin-bottom: 6px;
+}
+
+.guide-article a {
+    color: var(--primary-color);
+}
+
+/* Article atteint depuis une carte : brève mise en évidence */
+.guide-article:target {
+    animation: guide-highlight 1.6s ease-out;
+}
+
+@keyframes guide-highlight {
+    from { box-shadow: 0 0 0 3px var(--primary-color); }
+    to { box-shadow: var(--shadow); }
+}

@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="MyDay - iOS app for daily tracking with integration of your Activity data, Photos, Calendars, Reminders, Daily Quote, Horoscope, and iCloud synchronization">
-    <meta name="keywords" content="MyDay, iOS, app, daily tracking, health, photos, calendar, reminders, horoscope, daily quote, iCloud">
+    <meta name="description" content="MyDay - iOS app for daily tracking of your Calendars and Reminders, with Daily Quote, custom links, and iCloud synchronization">
+    <meta name="keywords" content="MyDay, iOS, app, daily tracking, calendar, reminders, daily quote, custom links, iCloud">
     <meta name="author" content="MyDay">
     <title>MyDay - Your day, simply organized</title>
     <link rel="stylesheet" href="../styles.css">
@@ -20,6 +20,7 @@
             </div>
             <ul class="nav-menu">
                 <li><a href="#features">Features</a></li>
+                <li><a href="#feature-guide">Feature Guide</a></li>
                 <li><a href="#guide">Guide</a></li>
                 <li><a href="#custom-links">Custom Links</a></li>
                 <li><a href="#faq">FAQ</a></li>
@@ -33,14 +34,15 @@
     <!-- Hero Section -->
     <header class="hero">
         <div class="container">
+            <p class="suite-banner"><span>MyDay is part of the <strong>MyApps</strong> suite.</span> <a href="https://josbine63.github.io/MyApps-docs/">See the documentation for all MyApps apps →</a></p>
             <div class="hero-icon-wrapper">
                 <img src="../Icon-App.png" alt="MyDay App Icon" class="hero-icon">
             </div>
             <h1 class="hero-title">MyDay</h1>
             <p class="hero-subtitle">Your day, simply organized</p>
             <p class="hero-description">
-                An intuitive iOS app that centralizes your activity data, photos, calendars, and reminders.
-                Enrich your daily life with a quote of the day and a horoscope. Everything stays on your devices, synced via iCloud.
+                An intuitive iOS app that centralizes your calendars and reminders, day by day.
+                Enrich your daily life with a quote of the day and custom links. Everything stays on your devices, synced via iCloud.
             </p>
             <div class="hero-buttons">
                 <a href="#" class="btn btn-primary">
@@ -59,89 +61,156 @@
         <div class="container">
             <h2 class="section-title">Key Features</h2>
             <div class="features-grid">
-                <div class="feature-card">
+                <a class="feature-card" href="#calendars">
                     <div class="feature-icon">📅</div>
                     <h3>Calendars</h3>
-                    <p>View all your events and appointments at a glance. Choose exactly which calendars to display. MyDay never creates, modifies, or deletes any event.</p>
-                </div>
+                    <p>View all your events and appointments at a glance. Choose exactly which calendars to display. MyDay never creates or deletes any event.</p>
+                </a>
 
-                <div class="feature-card">
+                <a class="feature-card" href="#reminders">
                     <div class="feature-icon">✅</div>
                     <h3>Reminders</h3>
                     <p>Manage your daily tasks with fine-grained selection of your reminder lists. Mark reminders as completed directly from the app.</p>
-                </div>
+                </a>
 
-                <div class="feature-card">
-                    <div class="feature-icon">💪</div>
-                    <h3>Activity Tracking</h3>
-                    <p>Enable it at your own pace in Settings. Track your steps, distance, and calories burned. MyDay never modifies any Health data.</p>
-                </div>
 
-                <div class="feature-card">
-                    <div class="feature-icon">📸</div>
-                    <h3>Photos</h3>
-                    <p>Enable photo display on your home screen. Choose the album of your choice and browse your memories. No photo is ever modified or deleted.</p>
-                </div>
 
-                <div class="feature-card">
+                <a class="feature-card" href="#quote">
                     <div class="feature-icon">💭</div>
                     <h3>Quote of the Day</h3>
                     <p>An inspiring quote every morning, automatically translated to match your device language. Enable it in Settings.</p>
-                </div>
+                </a>
 
-                <div class="feature-card">
-                    <div class="feature-icon">🔮</div>
-                    <h3>Daily Horoscope</h3>
-                    <p>Read your horoscope for the day based on your zodiac sign. Choose from multiple sources and check the reference for each. Enable in Settings.</p>
-                </div>
 
-                <div class="feature-card">
+                <a class="feature-card" href="#custom-links">
                     <div class="feature-icon">🔗</div>
                     <h3>Custom Links</h3>
                     <p>Associate Shortcuts links with your events or reminders. A simple tap on an agenda item opens the desired action directly.</p>
-                </div>
+                </a>
 
-                <div class="feature-card">
+                <a class="feature-card" href="#month-view">
                     <div class="feature-icon">📆</div>
                     <h3>Month View</h3>
                     <p>Check your schedule for the next 30 days from your home screen. A quick view to plan your week ahead.</p>
-                </div>
+                </a>
 
-                <div class="feature-card">
+                <a class="feature-card" href="#shared-calendars">
                     <div class="feature-icon">👥</div>
                     <h3>Shared Calendars</h3>
                     <p>Events from shared calendars or lists are automatically identified with a sharing icon, giving you a clear view of your group commitments.</p>
-                </div>
+                </a>
 
-                <div class="feature-card">
+                <a class="feature-card" href="#icloud-sync">
                     <div class="feature-icon">☁️</div>
                     <h3>iCloud Sync</h3>
                     <p>Your data is automatically synchronized across all your Apple devices. Custom links, preferences — everything stays in sync.</p>
-                </div>
+                </a>
 
-                <div class="feature-card">
+                <a class="feature-card" href="#privacy">
                     <div class="feature-icon">🔒</div>
                     <h3>Privacy Guaranteed</h3>
                     <p>Your data remains private. No collection, no sharing with third parties. Permissions are only requested when you choose to.</p>
-                </div>
+                </a>
 
-                <div class="feature-card">
+                <a class="feature-card" href="#multi-user-sync">
                     <div class="feature-icon">🔄</div>
                     <h3>Multi-User Synchronization</h3>
                     <p>Check off an event on your device, and all users sharing the same calendar will see the status sync automatically via iCloud. Perfect for family or team calendars.</p>
-                </div>
+                </a>
 
-                <div class="feature-card">
+                <a class="feature-card" href="#done-cancelled">
                     <div class="feature-icon">🔕</div>
                     <h3>Smart Alarm Management</h3>
                     <p>When you mark an event as completed, its notifications are automatically disabled so they won't bother you. Uncheck it and the alarms return exactly as they were.</p>
-                </div>
+                </a>
 
-                <div class="feature-card">
+                <a class="feature-card" href="#settings">
                     <div class="feature-icon">⚙️</div>
                     <h3>Full Control</h3>
-                    <p>Every feature is toggled on or off at your choice. Photos, Health, Quote of the Day, Horoscope — everything is in your hands.</p>
-                </div>
+                    <p>Choose your calendars, your reminder lists, the quote of the day and your custom links — everything is in your hands.</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Feature Guide : un article par carte de fonctionnalité -->
+    <section id="feature-guide" class="feature-guide">
+        <div class="container">
+            <h2 class="section-title">Feature Guide</h2>
+            <p class="feature-guide-intro">Tap a feature card to jump straight to its article.</p>
+            <div class="guide-articles">
+                <article class="guide-article" id="calendars">
+                    <h3>📅 Calendars and Daily Agenda</h3>
+                    <p>The main screen shows one page per day: the day's events and reminders, then the quote of the day. <strong>Swipe up or down</strong> to move to the next or previous day.</p>
+                    <ul>
+                        <li><strong>Day name</strong> - Tap it to return to today; long-press opens the Weather app</li>
+                        <li><strong>▶ arrow</strong> left of the date - Opens a calendar to jump to a specific date</li>
+                        <li><strong>▼ arrow</strong> right of the date - Opens the <a href="#month-view">next 30 days view</a></li>
+                        <li><strong>Each item</strong> - Color and icon of its calendar, title and time. Tap it to run its <a href="#custom-links">custom link</a> or open Calendar; long-press opens Calendar or Reminders directly. If the event contains a web address (a Zoom link, for example), the title is underlined in blue and opens it.</li>
+                    </ul>
+                    <p>Choose which calendars are shown in <strong>Settings → Calendars</strong>. MyDay never creates or deletes any event.</p>
+                </article>
+
+                <article class="guide-article" id="reminders">
+                    <h3>✅ Reminders</h3>
+                    <p>The day's reminders appear with your events. Choose which lists are shown in <strong>Settings → Reminder lists</strong>.</p>
+                    <p>Tap a reminder's ✓ checkmark to mark it as completed: it is completed in the Reminders app too. A web address in the reminder's URL field or notes makes it clickable.</p>
+                </article>
+
+                <article class="guide-article" id="done-cancelled">
+                    <h3>🔕 Done, Cancelled and Alarms</h3>
+                    <ul>
+                        <li><strong>✓ Done</strong> - The item is struck through in gray. For an event, its alarms are removed so they won't bother you; they are kept and come back exactly as they were if you uncheck it.</li>
+                        <li><strong>✗ Cancelled</strong> - The button left of the time strikes the item through in red and adds the line "Annulé" to its notes. Tap ✓ on a cancelled item to switch it straight to done.</li>
+                    </ul>
+                    <p>These states are saved in the event or reminder itself: they appear on your other devices and for the people who share the calendar (see <a href="#multi-user-sync">multi-user synchronization</a>).</p>
+                </article>
+
+                <article class="guide-article" id="quote">
+                    <h3>💭 Quote of the Day</h3>
+                    <p>Enable it in <strong>Settings → Features → Quote of the Day</strong>. A quote appears below your agenda, with its source (zenquotes.io).</p>
+                    <p><strong>French translation</strong> (iOS&nbsp;18 or later) - If your device is in French, go to the <strong>Translation</strong> section of Settings, tap <strong>Open the Translate app</strong>, download English and French, then come back and tap <strong>Check availability</strong>. The quote is then translated automatically.</p>
+                </article>
+
+                <article class="guide-article" id="month-view">
+                    <h3>📆 Next 30 Days View</h3>
+                    <p>Tap the <strong>▼</strong> arrow right of the date: the events and reminders of the next 30 days appear, grouped by day. Handy to plan your week or month.</p>
+                </article>
+
+                <article class="guide-article" id="shared-calendars">
+                    <h3>👥 Shared Calendars</h3>
+                    <p>The 👥 icon appears next to events and reminders from a shared calendar or list. To be recognized, the calendar or list name must contain one of these words:</p>
+                    <ul>
+                        <li><strong>English</strong> - Shared, Share, Family, Team, Work, Office, Group, Collective, Common, Together</li>
+                        <li><strong>French</strong> - Partagé, Partage, Famille, Familial, Équipe, Couple, Travail, Bureau, Groupe, Collectif, Commun</li>
+                    </ul>
+                    <p>For a shared item, tap the 👥 icon to mark it as done: a small green checkmark is added. The list and examples are in <strong>Settings → Sharing icon</strong>.</p>
+                </article>
+
+                <article class="guide-article" id="multi-user-sync">
+                    <h3>🔄 Multi-User Synchronization</h3>
+                    <p>When you mark an event done or cancelled, MyDay saves it in the event itself, in Calendar. People who share that calendar through iCloud and use MyDay see the same state. For a reminder in a shared list, it is completed in Reminders for everyone.</p>
+                    <p>Perfect for family or team calendars.</p>
+                </article>
+
+                <article class="guide-article" id="icloud-sync">
+                    <h3>☁️ iCloud Sync</h3>
+                    <p>Your <a href="#custom-links">custom links</a> and preferences sync through iCloud between your devices signed in to the same Apple Account. Done and cancelled states follow your iCloud calendars and reminders.</p>
+                    <p>Without iCloud, the app works normally on a single device.</p>
+                </article>
+
+                <article class="guide-article" id="settings">
+                    <h3>⚙️ Settings</h3>
+                    <p>Tap <strong>Settings</strong> at the bottom of the day page:</p>
+                    <ul>
+                        <li><strong>Data sources</strong> - Calendars, reminder lists and <a href="#custom-links">custom links</a></li>
+                        <li><strong>Features</strong> - <a href="#quote">Quote of the Day</a></li>
+                        <li><strong>Translation</strong> - Availability of automatic translation</li>
+                        <li><strong>Information</strong> - <a href="#shared-calendars">Sharing icon</a></li>
+                    </ul>
+                    <p>The <strong>Documentation</strong> button, at the bottom of the day page, opens this site.</p>
+                </article>
             </div>
         </div>
     </section>
@@ -163,7 +232,7 @@
                     <div class="step-number">2</div>
                     <div class="step-content">
                         <h3>Allow Calendar and Reminders</h3>
-                        <p>On first launch, the app requests access to your Calendars and Reminders. Before each permission, an explanation is shown to tell you why that access is needed. iOS does not offer read-only access to Calendar, but MyDay will never create or modify any event or reminder.</p>
+                        <p>On first launch, the app requests access to your Calendars and Reminders. Before each permission, an explanation is shown to tell you why that access is needed. iOS does not offer read-only access to Calendar, but MyDay will never create or delete any event or reminder.</p>
                     </div>
                 </div>
 
@@ -178,8 +247,8 @@
                 <div class="step">
                     <div class="step-number">4</div>
                     <div class="step-content">
-                        <h3>Enable optional features</h3>
-                        <p>In Settings, you can activate at your own pace: <strong>Photos</strong> (with album selection), <strong>Activity data</strong> (steps, distance, calories), <strong>Quote of the Day</strong>, and <strong>Daily Horoscope</strong>. Each activation is preceded by a clear explanation.</p>
+                        <h3>Enable the quote of the day</h3>
+                        <p>In Settings, enable the <strong>Quote of the Day</strong> if you wish. See the <a href="#feature-guide">feature guide</a> for French translation.</p>
                     </div>
                 </div>
 
@@ -351,16 +420,10 @@
                 <div class="faq-item">
                     <h3 class="faq-question">Why does the app request access to my Calendar and Reminders?</h3>
                     <div class="faq-answer">
-                        <p>These two permissions are necessary for the app to function. A detailed explanation is shown before each request. Regarding Calendar, iOS does not offer read-only access — MyDay will never create, modify, or delete any event.</p>
+                        <p>These two permissions are necessary for the app to function. A detailed explanation is shown before each request. Regarding Calendar, iOS does not offer read-only access — MyDay will never create or delete any event. It only changes an item when you mark it done or cancelled.</p>
                     </div>
                 </div>
 
-                <div class="faq-item">
-                    <h3 class="faq-question">Why aren't Photos and Health requested at launch?</h3>
-                    <div class="faq-answer">
-                        <p>These features are entirely optional. You enable them yourself in Settings, only if you want to. A clear explanation is shown before each permission so you can make an informed decision.</p>
-                    </div>
-                </div>
 
                 <div class="faq-item">
                     <h3 class="faq-question">Is the quote of the day translated?</h3>
@@ -369,12 +432,6 @@
                     </div>
                 </div>
 
-                <div class="faq-item">
-                    <h3 class="faq-question">How do I change my zodiac sign or horoscope source?</h3>
-                    <div class="faq-answer">
-                        <p>In Settings → Horoscope configuration, you can change your sign and choose from the available sources. The source in use is indicated below each horoscope displayed.</p>
-                    </div>
-                </div>
 
                 <div class="faq-item">
                     <h3 class="faq-question">What are custom links?</h3>
@@ -416,14 +473,13 @@
                 <p>At MyDay, your privacy is our top priority. We designed our app with privacy by design principles. Every permission is explained before being requested.</p>
 
                 <h3>Data Collection</h3>
-                <p>We collect NO personal data. The app only accesses information you choose to share (Calendars, Reminders, and optionally HealthKit and Photos) and this data remains exclusively on your devices.</p>
+                <p>We collect NO personal data. The app only accesses information you choose to share (Calendars and Reminders) and this data remains exclusively on your devices.</p>
 
                 <h3>Permissions Requested</h3>
-                <p><strong>On first launch:</strong> Calendar and Reminders — necessary to display your agenda. An explanation is provided before each request.<br>
-                <strong>On demand (in Settings):</strong> Photos and Health data — only if you decide to enable them. None of these permissions are required to use the app.</p>
+                <p><strong>On first launch:</strong> Calendar and Reminders — necessary to display your agenda. An explanation is provided before each request.</p>
 
                 <h3>What the app does not do</h3>
-                <p>MyDay never creates, modifies, or deletes any event or reminder. It never modifies any Health data. It never uploads or transfers your photos to our servers (we have none).</p>
+                <p>MyDay never creates or deletes any event or reminder. It only changes an item when you mark it done or cancelled (alarms, "Annulé" note). It never sends any data to our servers (we have none).</p>
 
                 <h3>Data Storage</h3>
                 <p>All data is stored locally on your device and, if you enable it, synchronized through your personal iCloud account. We have no access to your information.</p>
@@ -432,7 +488,7 @@
                 <p>We do not share, sell, or transmit your data to any third parties. Ever.</p>
 
                 <h3>Third-Party Services</h3>
-                <p>MyDay does not use any analytics, advertising, or third-party tracking services. The app contains no trackers. The quote of the day and horoscope sources are read-only third-party APIs — no personal data is sent to them.</p>
+                <p>MyDay does not use any analytics, advertising, or third-party tracking services. The app contains no trackers. The quote of the day source is a read-only third-party API — no personal data is sent to them.</p>
 
                 <h3>Your Rights</h3>
                 <p>You have full control over your data. You can revoke access permissions at any time in iOS settings. Deleting the app erases all local data.</p>
@@ -443,7 +499,7 @@
                 <h3>Contact</h3>
                 <p>For any privacy-related questions, contact us through the Support section below.</p>
 
-                <p><em>Last updated: February 2026</em></p>
+                <p><em>Last updated: December 2026</em></p>
             </div>
         </div>
     </section>
