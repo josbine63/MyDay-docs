@@ -509,30 +509,57 @@ section[id],
     scroll-margin-top: 90px;
 }
 
-/* Bandeau de la suite MyApps, au début de la page */
+/* Bandeau de la suite MyApps, à la place du titre de la section des fonctionnalités */
 .suite-banner {
     display: flex;
     width: fit-content;
     max-width: 100%;
-    margin-left: auto;
-    margin-right: auto;
+    margin: 0 auto 48px;
     flex-wrap: wrap;
     justify-content: center;
     gap: 6px;
-    padding: 8px 18px;
-    margin-bottom: 24px;
-    border: 1px solid rgba(255, 255, 255, 0.35);
+    padding: 10px 22px;
+    border: 1px solid var(--border-color);
     border-radius: 999px;
-    background: rgba(255, 255, 255, 0.15);
-    color: rgba(255, 255, 255, 0.95);
-    font-size: 0.9rem;
+    background: white;
+    color: var(--text-light);
+    font-size: 1.05rem;
 }
 
 .suite-banner a {
-    color: white;
+    color: var(--primary-color);
     font-weight: 600;
+    text-decoration: none;
+}
+
+.suite-banner a:hover,
+.suite-banner a:focus-visible {
     text-decoration: underline;
-    text-underline-offset: 3px;
+}
+
+/* Choix de langue dans la barre du haut (comme MyVehicule) */
+.nav-lang {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.875rem;
+}
+
+.nav-lang a {
+    color: var(--text-light);
+    text-decoration: none;
+    font-weight: 500;
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+.nav-lang a.active {
+    color: var(--primary-color);
+    background: rgba(0, 122, 255, 0.1);
+}
+
+.nav-lang span {
+    color: var(--border-color);
 }
 
 /* Cartes cliquables : elles mènent à l'article du guide correspondant */

@@ -79,50 +79,6 @@ window.addEventListener('scroll', () => {
     lastScroll = currentScroll;
 });
 
-// Mobile menu toggle (for future enhancement)
-function createMobileMenu() {
-    if (window.innerWidth <= 480) {
-        const navMenu = document.querySelector('.nav-menu');
-        const navbar = document.querySelector('.navbar .container');
-        
-        if (!document.querySelector('.mobile-menu-toggle')) {
-            const toggleBtn = document.createElement('button');
-            toggleBtn.className = 'mobile-menu-toggle';
-            toggleBtn.innerHTML = '☰';
-            toggleBtn.style.cssText = `
-                background: none;
-                border: none;
-                font-size: 1.5rem;
-                cursor: pointer;
-                color: var(--text-dark);
-            `;
-            
-            toggleBtn.addEventListener('click', () => {
-                navMenu.style.display = navMenu.style.display === 'flex' ? 'none' : 'flex';
-                if (navMenu.style.display === 'flex') {
-                    navMenu.style.cssText = `
-                        display: flex;
-                        flex-direction: column;
-                        position: absolute;
-                        top: 100%;
-                        left: 0;
-                        right: 0;
-                        background: white;
-                        padding: 20px;
-                        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
-                    `;
-                }
-            });
-            
-            navbar.appendChild(toggleBtn);
-        }
-    }
-}
-
-// Initialize mobile menu on load and resize
-window.addEventListener('load', createMobileMenu);
-window.addEventListener('resize', createMobileMenu);
-
 // Console welcome message
 console.log('%c MyDay Documentation ', 'background: #007AFF; color: white; font-size: 16px; padding: 10px;');
 console.log('Bienvenue sur la documentation de MyDay! 🚀');
