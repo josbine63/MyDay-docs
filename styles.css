@@ -509,34 +509,6 @@ section[id],
     scroll-margin-top: 90px;
 }
 
-/* Bandeau de la suite MyApps, à la place du titre de la section des fonctionnalités */
-.suite-banner {
-    display: flex;
-    width: fit-content;
-    max-width: 100%;
-    margin: 0 auto 48px;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 6px;
-    padding: 10px 22px;
-    border: 1px solid var(--border-color);
-    border-radius: 999px;
-    background: white;
-    color: var(--text-light);
-    font-size: 1.05rem;
-}
-
-.suite-banner a {
-    color: var(--primary-color);
-    font-weight: 600;
-    text-decoration: none;
-}
-
-.suite-banner a:hover,
-.suite-banner a:focus-visible {
-    text-decoration: underline;
-}
-
 /* Choix de langue dans la barre du haut (comme MyVehicule) */
 .nav-lang {
     display: flex;
@@ -644,4 +616,47 @@ a.feature-card:focus-visible {
 @keyframes guide-highlight {
     from { box-shadow: 0 0 0 3px var(--primary-color); }
     to { box-shadow: var(--shadow); }
+}
+
+/* Bandeau de la suite MyApps, au centre de la barre du haut */
+.navbar .container {
+    position: relative;
+}
+
+.suite-banner {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    color: var(--text-light);
+    font-size: 0.9rem;
+    white-space: nowrap;
+}
+
+.suite-banner a {
+    color: var(--primary-color);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.suite-banner a:hover,
+.suite-banner a:focus-visible {
+    text-decoration: underline;
+}
+
+/* Petits écrans : le bandeau passe sur une deuxième ligne de la barre */
+@media (max-width: 640px) {
+    .navbar .container {
+        flex-wrap: wrap;
+        row-gap: 6px;
+    }
+
+    .suite-banner {
+        position: static;
+        transform: none;
+        order: 3;
+        flex-basis: 100%;
+        text-align: center;
+        white-space: normal;
+        font-size: 0.8rem;
+    }
 }
