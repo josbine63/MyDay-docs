@@ -511,7 +511,11 @@ section[id],
 
 /* Bandeau de la suite MyApps, au début de la page */
 .suite-banner {
-    display: inline-flex;
+    display: flex;
+    width: fit-content;
+    max-width: 100%;
+    margin-left: auto;
+    margin-right: auto;
     flex-wrap: wrap;
     justify-content: center;
     gap: 6px;
