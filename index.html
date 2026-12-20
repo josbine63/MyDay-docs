@@ -1,213 +1,374 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="MyDay - Your day, simply organized | Votre journée, organisée simplement">
-    <title>MyDay - Language Selection</title>
-    <link rel="icon" type="image/png" href="Icon-App.png">
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: 20px;
-        }
-
-        .language-container {
-            background: white;
-            border-radius: 20px;
-            padding: 60px 40px;
-            max-width: 600px;
-            width: 100%;
-            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
-            text-align: center;
-            animation: fadeIn 0.5s ease-out;
-        }
-
-        @keyframes fadeIn {
-            from {
-                opacity: 0;
-                transform: translateY(20px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        .app-icon {
-            width: 120px;
-            height: 120px;
-            margin: 0 auto 30px;
-            border-radius: 26px;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
-        }
-
-        h1 {
-            font-size: 2.5rem;
-            color: #2d3748;
-            margin-bottom: 10px;
-            font-weight: 700;
-        }
-
-        .subtitle {
-            font-size: 1.2rem;
-            color: #718096;
-            margin-bottom: 50px;
-        }
-
-        .language-title {
-            font-size: 1.3rem;
-            color: #4a5568;
-            margin-bottom: 30px;
-            font-weight: 600;
-        }
-
-        .language-buttons {
-            display: flex;
-            gap: 20px;
-            justify-content: center;
-            flex-wrap: wrap;
-        }
-
-        .language-btn {
-            display: flex;
-            align-items: center;
-            gap: 15px;
-            padding: 20px 40px;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            text-decoration: none;
-            border-radius: 12px;
-            font-size: 1.1rem;
-            font-weight: 600;
-            transition: all 0.3s ease;
-            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
-            min-width: 200px;
-            justify-content: center;
-        }
-
-        .language-btn:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 8px 25px rgba(102, 126, 234, 0.5);
-        }
-
-        .language-btn:active {
-            transform: translateY(-1px);
-        }
-
-        .flag {
-            font-size: 2rem;
-        }
-
-        .footer-note {
-            margin-top: 40px;
-            font-size: 0.9rem;
-            color: #a0aec0;
-        }
-
-        @media (max-width: 600px) {
-            .language-container {
-                padding: 40px 30px;
-            }
-
-            h1 {
-                font-size: 2rem;
-            }
-
-            .subtitle {
-                font-size: 1rem;
-            }
-
-            .language-buttons {
-                flex-direction: column;
-            }
-
-            .language-btn {
-                width: 100%;
-            }
-        }
-
-        /* Bandeau de la suite MyApps */
-        .suite-banner {
-            display: inline-block;
-            margin-bottom: 28px;
-            padding: 8px 16px;
-            border: 1px solid #e2e8f0;
-            border-radius: 999px;
-            color: #718096;
-            font-size: 0.85rem;
-            line-height: 1.5;
-        }
-
-        .suite-banner a {
-            color: inherit;
-            font-weight: 600;
-        }
-    </style>
+    <title>MyDay - Documentation</title>
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="apple-touch-icon" href="images/favicon.png">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-    <div class="language-container">
-        <p class="suite-banner">MyDay fait partie de la suite <a href="https://josbine63.github.io/MyApps-docs/">MyApps</a></p>
-        <img src="Icon-App.png" alt="MyDay Icon" class="app-icon">
-        <h1>MyDay</h1>
-        <p class="subtitle">Your day, simply organized</p>
-        
-        <p class="language-title">Choose your language / Choisissez votre langue</p>
-        
-        <div class="language-buttons">
-            <a href="en/index.html" class="language-btn">
-                <span class="flag">🇬🇧</span>
-                <span>English</span>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <img src="images/favicon.png" alt="MyDay" class="logo-icon">
+                <span>MyDay</span>
             </a>
-            <a href="fr/index.html" class="language-btn">
-                <span class="flag">🇫🇷</span>
-                <span>Français</span>
-            </a>
+            <p class="suite-banner">MyDay fait partie de la suite <a href="https://josbine63.github.io/MyApps-docs/">MyApps</a></p>
+            <div class="nav-lang">
+                <a href="index.html" class="active">FR</a>
+                <span>|</span>
+                <a href="en/index.html">EN</a>
+            </div>
         </div>
-        
-        <p class="footer-note">
-            The language will be saved for your next visit<br>
-            La langue sera sauvegardée pour votre prochaine visite
-        </p>
-    </div>
+    </nav>
 
-    <script>
-        // Auto-detect and redirect based on browser language (optional)
-        // Uncomment the following code to enable auto-redirect
-        
-        /*
-        const userLang = navigator.language || navigator.userLanguage;
-        const savedLang = localStorage.getItem('myday-language');
-        
-        if (savedLang) {
-            window.location.href = savedLang === 'fr' ? 'fr/index.html' : 'en/index.html';
-        } else if (userLang.startsWith('fr')) {
-            localStorage.setItem('myday-language', 'fr');
-            window.location.href = 'fr/index.html';
-        } else {
-            localStorage.setItem('myday-language', 'en');
-            window.location.href = 'en/index.html';
-        }
-        */
+    <header class="hero">
+        <div class="hero-content">
+            <img src="images/favicon.png" alt="MyDay" class="hero-icon">
+            <h1>MyDay</h1>
+            <p class="hero-subtitle">Votre journée, organisée simplement</p>
+            <p class="hero-description">
+                Une application iOS intuitive qui centralise vos calendriers et rappels, jour par jour. Enrichissez votre quotidien avec une pensée du jour et des liens personnalisés. Tout reste sur vos appareils, synchronisé via iCloud.
+            </p>
+            <div class="hero-badges">
+                <span class="badge">iOS</span>
+                <span class="badge">iPadOS</span>
+                <span class="badge">Calendrier et Rappels</span>
+                <span class="badge">iCloud</span>
+            </div>
+        </div>
+    </header>
 
-        // Save language choice when clicking a button
-        document.querySelectorAll('.language-btn').forEach(btn => {
-            btn.addEventListener('click', (e) => {
-                const lang = e.currentTarget.href.includes('/fr/') ? 'fr' : 'en';
-                localStorage.setItem('myday-language', lang);
-            });
-        });
-    </script>
+    <main>
+        <section id="features" class="section">
+            <div class="container">
+                <h2>Fonctionnalités</h2>
+
+                <div class="features-grid">
+                    <a class="feature-card" href="#calendars">
+                        <div class="feature-icon">📅</div>
+                        <h3>Calendriers</h3>
+                        <p>Visualisez tous vos événements et rendez-vous en un coup d'œil. Choisissez exactement quels calendriers afficher. MyDay ne crée ni ne supprime aucun événement.</p>
+                    </a>
+
+                    <a class="feature-card" href="#reminders">
+                        <div class="feature-icon">✅</div>
+                        <h3>Rappels</h3>
+                        <p>Gérez vos tâches quotidiennes avec une sélection fine de vos listes de rappels. Marquez des rappels comme complétés directement depuis l'app.</p>
+                    </a>
+
+                    <a class="feature-card" href="#quote">
+                        <div class="feature-icon">💭</div>
+                        <h3>Pensée du jour</h3>
+                        <p>Une citation inspirante chaque matin, automatiquement traduite en français si votre appareil est configuré en français. Activez-la dans les Réglages.</p>
+                    </a>
+
+                    <a class="feature-card" href="#custom-links">
+                        <div class="feature-icon">🔗</div>
+                        <h3>Liens personnalisés</h3>
+                        <p>Associez des liens Shortcuts à vos événements ou rappels. Un simple tap sur un élément de votre agenda ouvre directement l'action souhaitée.</p>
+                    </a>
+
+                    <a class="feature-card" href="#month-view">
+                        <div class="feature-icon">📆</div>
+                        <h3>Vue Mensuel</h3>
+                        <p>Consultez votre emploi du temps sur les 30 prochains jours depuis votre écran principal. Une vue rapide pour planifier votre semaine.</p>
+                    </a>
+
+                    <a class="feature-card" href="#shared-calendars">
+                        <div class="feature-icon">👥</div>
+                        <h3>Calendriers partagés</h3>
+                        <p>Les événements provenant de calendriers ou listes partagés sont automatiquement identifiés avec une icône de partage, pour une vue claire de vos engagements en groupe.</p>
+                    </a>
+
+                    <a class="feature-card" href="#icloud-sync">
+                        <div class="feature-icon">☁️</div>
+                        <h3>Synchronisation iCloud</h3>
+                        <p>Vos données sont automatiquement synchronisées sur tous vos appareils Apple. Liens personnalisés, préférences — tout reste en sync.</p>
+                    </a>
+
+                    <a class="feature-card" href="#privacy">
+                        <div class="feature-icon">🔒</div>
+                        <h3>Confidentialité garantie</h3>
+                        <p>Vos données restent privées. Aucune collecte, aucun partage avec des tiers. Les permissions sont demandées uniquement quand vous le choisissez.</p>
+                    </a>
+
+                    <a class="feature-card" href="#multi-user-sync">
+                        <div class="feature-icon">🔄</div>
+                        <h3>Synchronisation multi-utilisateurs</h3>
+                        <p>Cochez un événement sur votre appareil, et tous les utilisateurs partageant le même calendrier verront le statut se synchroniser automatiquement via iCloud. Parfait pour les calendriers familiaux ou d'équipe.</p>
+                    </a>
+
+                    <a class="feature-card" href="#done-cancelled">
+                        <div class="feature-icon">🔕</div>
+                        <h3>Gestion intelligente des alarmes</h3>
+                        <p>Quand vous marquez un événement comme complété, ses notifications sont automatiquement désactivées pour ne plus vous déranger. Décochez-le et les alarmes reviennent à l'identique.</p>
+                    </a>
+
+                    <a class="feature-card" href="#settings">
+                        <div class="feature-icon">⚙️</div>
+                        <h3>Contrôle total</h3>
+                        <p>Choisissez vos calendriers, vos listes de rappels, la pensée du jour et vos liens personnalisés — tout est entre vos mains.</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="guide" class="section section-alt">
+            <div class="container">
+                <h2>Guide d'utilisation</h2>
+
+                <div class="guide-content">
+                    <article class="guide-article" id="getting-started">
+                        <h3>🚀 Premiers pas</h3>
+                        <ol>
+                        <li><strong>Téléchargez l'application</strong> - Installez MyDay depuis l'App Store sur votre iPhone ou iPad. L'application nécessite iOS 17.0 ou version ultérieure.</li>
+                        <li><strong>Autorisez Calendrier et Rappels</strong> - Lors du premier lancement, l'app vous demande l'accès à vos Calendriers et Rappels. Avant chaque permission, une explication vous est affichée pour vous indiquer pourquoi cet accès est nécessaire. iOS ne propose pas d'accès en lecture seule au Calendrier, mais MyDay ne créera jamais d'événement ni de rappel.</li>
+                        <li><strong>Choisissez vos calendriers et rappels</strong> - Dans les Réglages, sélectionnez exactement quels calendriers et quelles listes de rappels vous souhaitez afficher sur votre écran principal.</li>
+                        <li><strong>Activez la pensée du jour</strong> - Dans les Réglages, activez la <strong>Pensée du jour</strong> si vous le souhaitez. Voir le <a href="#quote">guide des fonctionnalités</a> pour la traduction en français.</li>
+                        <li><strong>Créez des liens personnalisés</strong> - Dans les Réglages → Liens personnalisés, associez des Shortcuts à vos événements ou rappels récurrents. Un tap sur l'élément dans votre agenda lance directement l'action.</li>
+                        <li><strong>Activez iCloud (optionnel)</strong> - Si vous utilisez plusieurs appareils Apple, assurez-vous que iCloud est activé pour synchroniser vos préférences et liens personnalisés automatiquement.</li>
+                        </ol>
+                    </article>
+
+                    <article class="guide-article" id="calendars">
+                        <h3>📅 Calendriers et agenda du jour</h3>
+                        <p>L'écran principal présente une page par jour: les événements et rappels du jour, puis la pensée du jour. <strong>Glissez vers le haut ou vers le bas</strong> pour passer au jour suivant ou précédent.</p>
+                        <ul>
+                        <li><strong>Nom du jour</strong> - Touchez-le pour revenir à aujourd'hui; un appui long ouvre l'app Météo</li>
+                        <li><strong>Flèche ▶</strong> à gauche de la date - Ouvre un calendrier pour aller à une date précise</li>
+                        <li><strong>Flèche ▼</strong> à droite de la date - Ouvre la <a href="#month-view">vue des 30 prochains jours</a></li>
+                        <li><strong>Chaque élément</strong> - Couleur et icône de son calendrier, titre et heure. Touchez-le pour lancer son <a href="#custom-links">lien personnalisé</a> ou ouvrir Calendrier; un appui long ouvre directement Calendrier ou Rappels. Si l'événement contient une adresse web (lien Zoom, par exemple), le titre est souligné en bleu et l'ouvre.</li>
+                        </ul>
+                        <p>Choisissez les calendriers affichés dans <strong>Réglages → Calendriers</strong>. MyDay ne crée ni ne supprime aucun événement.</p>
+                    </article>
+
+                    <article class="guide-article" id="reminders">
+                        <h3>✅ Rappels</h3>
+                        <p>Les rappels du jour s'affichent avec vos événements. Choisissez les listes affichées dans <strong>Réglages → Listes de rappels</strong>.</p>
+                        <p>Touchez le crochet ✓ d'un rappel pour le marquer comme complété: il l'est aussi dans l'app Rappels. Une adresse web dans le champ URL ou les notes du rappel le rend cliquable.</p>
+                    </article>
+
+                    <article class="guide-article" id="done-cancelled">
+                        <h3>🔕 Fait, annulé et alarmes</h3>
+                        <ul>
+                        <li><strong>✓ Fait</strong> - L'élément est barré en gris. Pour un événement, ses alarmes sont retirées pour ne plus vous déranger; elles sont gardées et reviennent à l'identique si vous le décochez.</li>
+                        <li><strong>✗ Annulé</strong> - Le bouton à gauche de l'heure barre l'élément en rouge et ajoute la ligne « Annulé » dans ses notes. Touchez ✓ sur un élément annulé pour le passer directement à fait.</li>
+                        </ul>
+                        <p>Ces états sont enregistrés dans l'événement ou le rappel lui-même: ils se retrouvent sur vos autres appareils et chez les personnes qui partagent le calendrier (voir <a href="#multi-user-sync">synchronisation entre utilisateurs</a>).</p>
+                    </article>
+
+                    <article class="guide-article" id="quote">
+                        <h3>💭 Pensée du jour</h3>
+                        <p>Activez-la dans <strong>Réglages → Fonctionnalités → Pensée du jour</strong>. Une citation s'affiche sous votre agenda, avec sa source (zenquotes.io).</p>
+                        <p><strong>Traduction en français</strong> (iOS&nbsp;18 ou plus récent) - Dans Réglages, section <strong>Traduction</strong>, touchez <strong>Ouvrir l'app Traduire</strong>, téléchargez les langues Anglais et Français, puis revenez et touchez <strong>Vérifier la disponibilité</strong>. La citation est alors traduite automatiquement.</p>
+                    </article>
+
+                    <article class="guide-article" id="month-view">
+                        <h3>📆 Vue des 30 prochains jours</h3>
+                        <p>Touchez la flèche <strong>▼</strong> à droite de la date: les événements et rappels des 30 prochains jours s'affichent, regroupés par jour. Pratique pour planifier votre semaine ou votre mois.</p>
+                    </article>
+
+                    <article class="guide-article" id="shared-calendars">
+                        <h3>👥 Calendriers partagés</h3>
+                        <p>L'icône 👥 apparaît à côté des événements et rappels d'un calendrier ou d'une liste partagés. Pour être reconnu, le nom du calendrier ou de la liste doit contenir un de ces mots:</p>
+                        <ul>
+                        <li><strong>Français</strong> - Partagé, Partage, Famille, Familial, Équipe, Couple, Travail, Bureau, Groupe, Collectif, Commun</li>
+                        <li><strong>Anglais</strong> - Shared, Share, Family, Team, Work, Office, Group, Collective, Common, Together</li>
+                        </ul>
+                        <p>Pour un élément partagé, touchez l'icône 👥 pour le marquer comme fait: un petit crochet vert s'y ajoute. La liste et des exemples sont dans <strong>Réglages → Icône de partage</strong>.</p>
+                    </article>
+
+                    <article class="guide-article" id="multi-user-sync">
+                        <h3>🔄 Synchronisation entre utilisateurs</h3>
+                        <p>Quand vous marquez un événement fait ou annulé, MyDay l'enregistre dans l'événement lui-même, dans Calendrier. Les personnes qui partagent ce calendrier par iCloud et utilisent MyDay voient le même état. Pour un rappel d'une liste partagée, il est complété dans Rappels pour tout le monde.</p>
+                        <p>Parfait pour les calendriers familiaux ou d'équipe.</p>
+                    </article>
+
+                    <article class="guide-article" id="icloud-sync">
+                        <h3>☁️ Synchronisation iCloud</h3>
+                        <p>Vos <a href="#custom-links">liens personnalisés</a> et vos préférences se synchronisent par iCloud entre vos appareils connectés au même compte Apple. Les états fait et annulé suivent vos calendriers et rappels iCloud.</p>
+                        <p>Sans iCloud, l'app fonctionne normalement sur un seul appareil.</p>
+                    </article>
+
+                    <article class="guide-article" id="settings">
+                        <h3>⚙️ Réglages</h3>
+                        <p>Touchez <strong>Réglages</strong> au bas de la page du jour:</p>
+                        <ul>
+                        <li><strong>Sources de données</strong> - Calendriers, listes de rappels et <a href="#custom-links">liens personnalisés</a></li>
+                        <li><strong>Fonctionnalités</strong> - <a href="#quote">Pensée du jour</a></li>
+                        <li><strong>Traduction</strong> - Disponibilité de la traduction automatique</li>
+                        <li><strong>Informations</strong> - <a href="#shared-calendars">Icône de partage</a></li>
+                        </ul>
+                        <p>Le bouton <strong>Documentation</strong>, au bas de la page du jour, ouvre ce site.</p>
+                    </article>
+
+                    <article class="guide-article" id="custom-links">
+                        <h3>🔗 Liens personnalisés</h3>
+                        <p>Les liens personnalisés vous permettent d'associer des raccourcis Shortcuts à vos événements et rappels. Un simple tap sur votre agenda déclenche instantanément l'action souhaitée.</p>
+                        <p><strong>1. Créez un raccourci dans l'app Shortcuts</strong></p>
+                        <p>Ouvrez l'app <strong>Shortcuts</strong> sur votre iPhone et créez un nouveau raccourci. Par exemple :</p>
+                        <ul>
+                        <li><strong>Ouvrir Zoom</strong> : Action "Ouvrir les URLs" avec votre lien de réunion</li>
+                        <li><strong>Appeler</strong> : Action "Recevoir du texte" puis "Appeler [Texte d'entrée]"</li>
+                        <li><strong>Navigation</strong> : Action "Obtenir les directions vers [Adresse]"</li>
+                        <li><strong>Musique</strong> : Action "Lire la playlist [Nom]"</li>
+                        </ul>
+                        <p><em>💡 Astuce : Pour recevoir des paramètres, ajoutez l'action "Recevoir du texte" au début de votre raccourci.</em></p>
+                        <p><strong>2. Configurez le lien dans MyDay</strong></p>
+                        <p>Dans MyDay, allez dans <strong>Réglages → Liens personnalisés</strong> :</p>
+                        <ol>
+                        <li>Appuyez sur le bouton <strong>+</strong></li>
+                        <li>Entrez le <strong>Mot-clé</strong> qui apparaît dans vos événements (ex: "Zoom", "Appeler", "Gym")</li>
+                        <li>Choisissez votre <strong>Raccourci</strong> dans la liste</li>
+                        <li>Sauvegardez</li>
+                        </ol>
+                        <p><em>💡 Le mot-clé doit correspondre exactement au début du titre de vos événements (non sensible à la casse).</em></p>
+                        <p><strong>3. Utilisez le lien dans votre agenda</strong></p>
+                        <p>Créez un événement ou rappel dont le titre commence par votre mot-clé. Une icône 🔗 apparaîtra automatiquement à côté de l'élément.</p>
+                        <p><strong>Exemples :</strong></p>
+                        <ul>
+                        <li><strong>"Zoom réunion équipe"</strong> → Mot-clé : "Zoom" → Ouvre votre lien Zoom</li>
+                        <li><strong>"Gym séance cardio"</strong> → Mot-clé : "Gym" → Lance votre playlist d'entraînement</li>
+                        <li><strong>"Rappel prendre médicaments"</strong> → Mot-clé : "Rappel" → Ouvre l'app Santé</li>
+                        </ul>
+                        <p><strong>4. Passez des paramètres à votre raccourci</strong></p>
+                        <p>Utilisez le format <strong>Mot-clé : paramètre</strong> dans le titre de votre événement pour transmettre des informations au raccourci.</p>
+                        <p><strong>Exemples avancés :</strong></p>
+                        <ul>
+                        <li><strong>"Appeler : Marie"</strong> → Le raccourci reçoit "Marie" en entrée</li>
+                        <li><strong>"Navigation : 123 rue Example"</strong> → Le raccourci reçoit l'adresse</li>
+                        <li><strong>"Email : Rapport mensuel"</strong> → Le raccourci reçoit le sujet</li>
+                        <li><strong>"Message : Salut"</strong> → Le raccourci reçoit le texte du message</li>
+                        </ul>
+                        <p><em>⚠️ Important : Votre raccourci doit contenir l'action "Recevoir du texte" pour exploiter le paramètre.</em></p>
+                        <p><strong>5. Exemples de cas d'usage</strong></p>
+                        <p><strong>🎯 Réunions virtuelles</strong><br>
+                        Mot-clé : "Zoom" → Raccourci qui ouvre votre lien Zoom personnel<br>
+                        <em>Titre événement : "Zoom standup quotidien"</em></p>
+                        <p><strong>📞 Appels rapides</strong><br>
+                        Mot-clé : "Appeler" → Raccourci avec "Recevoir du texte" puis "Appeler [contact]"<br>
+                        <em>Titre événement : "Appeler : Docteur Dupont"</em></p>
+                        <p><strong>🚗 Navigation</strong><br>
+                        Mot-clé : "Aller" → Raccourci avec "Recevoir du texte" puis "Obtenir directions"<br>
+                        <em>Titre événement : "Aller : 123 rue de Paris, Montréal"</em></p>
+                        <p><strong>💊 Santé</strong><br>
+                        Mot-clé : "Médicament" → Raccourci qui ouvre l'app Santé ou journal médical<br>
+                        <em>Titre rappel : "Médicament aspirine"</em></p>
+                        <p><strong>🎵 Musique contextuelle</strong><br>
+                        Mot-clé : "Gym" → Raccourci qui lance votre playlist d'entraînement<br>
+                        <em>Titre événement : "Gym entraînement"</em></p>
+                        <p><strong>💡 Astuces avancées</strong></p>
+                        <ul>
+                        <li><strong>Synchronisation iCloud</strong> : Vos liens personnalisés se synchronisent automatiquement sur tous vos appareils Apple.</li>
+                        <li><strong>Modification rapide</strong> : Appuyez longuement sur un lien existant pour le modifier ou le supprimer.</li>
+                        <li><strong>Icône 🔗</strong> : Cette icône apparaît uniquement si le mot-clé est trouvé au début du titre de l'événement.</li>
+                        <li><strong>Ordre d'exécution</strong> : Les mots-clés sont vérifiés du plus long au plus court pour éviter les conflits.</li>
+                        <li><strong>Test rapide</strong> : Créez un événement test pour vérifier que votre lien fonctionne avant de l'utiliser sur des événements récurrents.</li>
+                        <li><strong>Retour à MyDay</strong> : Lors de l'utilisation d'un raccourci, ou si vous souhaitez simplement revenir à MyDay, ajoutez l'URL <code>MyDay://</code> comme dernière action de votre raccourci. En cliquant dessus, vous serez redirigé directement vers l'application MyDay.</li>
+                        </ul>
+                    </article>
+
+                    <article class="guide-article" id="privacy">
+                        <h3>🔒 Confidentialité</h3>
+                        <p><strong>Notre engagement</strong> - Chez MyDay, votre vie privée est notre priorité absolue. Nous avons conçu notre application avec le principe de confidentialité dès la conception. Chaque permission est expliquée avant d'être demandée.</p>
+                        <p><strong>Collecte de données</strong> - Nous ne collectons AUCUNE donnée personnelle. L'application accède uniquement aux informations que vous choisissez de partager (Calendriers et Rappels) et ces données restent exclusivement sur vos appareils.</p>
+                        <p><strong>Permissions demandées</strong> - <strong>Au premier lancement :</strong> Calendrier et Rappels — nécessaires pour afficher votre agenda. Une explication est fournie avant chaque demande.</p>
+                        <p><strong>Ce que l'app ne fait pas</strong> - MyDay ne crée ni ne supprime jamais d'événement ou de rappel. Elle modifie une entrée seulement quand vous la marquez faite ou annulée (alarmes, mention « Annulé »). Elle n'envoie aucune donnée vers nos serveurs (nous n'en avons aucun).</p>
+                        <p><strong>Stockage des données</strong> - Toutes les données sont stockées localement sur votre appareil et, si vous l'activez, synchronisées via votre compte iCloud personnel. Nous n'avons aucun accès à vos informations.</p>
+                        <p><strong>Partage avec des tiers</strong> - Nous ne partageons, ne vendons ni ne transmettons vos données à aucun tiers. Jamais.</p>
+                        <p><strong>Services tiers</strong> - MyDay n'utilise aucun service d'analyse, de publicité ou de suivi tiers. L'application ne contient aucun tracker. La source de la pensée du jour est une API tierce en lecture seule — aucune donnée personnelle n'y est envoyée.</p>
+                        <p><strong>Vos droits</strong> - Vous contrôlez entièrement vos données. Vous pouvez révoquer les permissions d'accès à tout moment dans les réglages iOS. La suppression de l'application efface toutes les données locales.</p>
+                        <p><strong>Modifications de la politique</strong> - Toute modification de cette politique sera communiquée via une mise à jour de l'application et publiée sur cette page.</p>
+                        <p><strong>Contact</strong> - Pour toute question concernant la confidentialité, contactez-nous via la section Support ci-dessous.</p>
+                        <p><em>Dernière mise à jour : Décembre 2026</em></p>
+                    </article>
+
+                    <article class="guide-article" id="support">
+                        <h3>✉️ Support</h3>
+                        <p>Besoin d'aide ? Une question ? Nous sommes là pour vous aider.</p>
+                        <ul>
+                        <li><strong>📧 Email</strong> - Contactez-nous par email pour toute question ou problème: <a href="mailto:clic-reverence-2s@icloud.com">support</a></li>
+                        <li><strong>💬 Feedback</strong> - Partagez vos idées et suggestions pour améliorer l'app: <a href="mailto:clic-reverence-2s@icloud.com">feedback</a></li>
+                        <li><strong>🐛 Signaler un bug</strong> - Trouvé un problème ? Aidez-nous à l'améliorer: <a href="mailto:clic-reverence-2s@icloud.com">bugs</a></li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="section">
+            <div class="container">
+                <h2>Questions fréquentes</h2>
+
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>Quelles sont les exigences système ?</summary>
+                        <p>MyDay nécessite iOS 17.0 ou version ultérieure. L'application est compatible avec iPhone et iPad.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Mes données sont-elles sécurisées ?</summary>
+                        <p>Absolument. Toutes vos données restent sur vos appareils et dans votre iCloud personnel. Nous ne collectons, ne stockons et ne partageons aucune de vos informations personnelles.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>L'application est-elle gratuite ?</summary>
+                        <p>MyDay coûte $1 USD mais est entièrement sans publicité ni achat intégré. Toutes les fonctionnalités sont incluses.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Puis-je utiliser l'app sans iCloud ?</summary>
+                        <p>Oui, l'application fonctionne parfaitement sans iCloud. Vous perdrez uniquement la synchronisation de vos préférences et liens personnalisés entre appareils.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Pourquoi l'app demande-t-elle l'accès à mes Calendrier et Rappels ?</summary>
+                        <p>Ces deux permissions sont nécessaires au bon fonctionnement de l'app. Une explication détaillée est affichée avant chaque demande. Concernant le Calendrier, iOS ne propose pas d'accès en lecture seule — MyDay ne créera ni ne supprimera jamais d'événement. Il modifie une entrée seulement quand vous la marquez faite ou annulée.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>La pensée du jour est-elle en français ?</summary>
+                        <p>Oui. Si votre appareil est configuré en français, la pensée du jour est automatiquement traduite avant d'être affichée. Aucune version anglaise n'apparaît.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Qu'est-ce sont les liens personnalisés ?</summary>
+                        <p>Les liens personnalisés permettent d'associer une action Shortcuts à un événement ou rappel de votre agenda. Par exemple, un tap sur "Réunion Zoom" peut directement ouvrir votre lien Zoom. Une icône 🔗 apparaît à côté des éléments qui ont un lien associé.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Puis-je passer des informations à un raccourci ?</summary>
+                        <p>Oui. Si vous utilisez le format <strong>Mot-clé : paramètre</strong> dans le titre de votre événement ou rappel, tout ce qui suit le deux-points est automatiquement transmis au raccourci. Par exemple, "Appeler : Marie" lancera votre raccourci "Téléphoner" en lui passant "Marie" comme texte d'entrée. Le raccourci doit contenir l'action "Recevoir du texte" pour exploiter cette donnée.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Que signifie l'icône 👥 à côté d'un événement ?</summary>
+                        <p>Cette icône indique que l'événement ou le rappel provient d'un calendrier ou d'une liste partagée (ex : "Famille", "Équipe", "Couple"). Elle vous permet de distinguer rapidement vos engagements personnels de ceux partagés avec d'autres personnes.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Comment revenir à MyDay après l'exécution d'un raccourci ?</summary>
+                        <p>Utilisez l'URL <strong>MyDay://</strong> pour revenir directement à l'application. Ajoutez simplement une action « Ouvrir les URLs » avec <code>MyDay://</code> à la fin de votre raccourci Shortcuts. Après l'exécution du raccourci, vous serez automatiquement redirigé vers MyDay.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>MyDay - Votre journée, organisée simplement</p>
+            <p class="footer-links">
+                <a href="index.html">Français</a> |
+                <a href="en/index.html">English</a>
+            </p>
+        </div>
+    </footer>
 </body>
 </html>
